@@ -96,7 +96,7 @@ function renderRecipesList(recipesArray) {
     recipesContainerElement.innerHTML = '';
 
     if (recipesArray.length === 0) {
-        showStatusMessage('Ничего не найдено. Попробуйте: курица, яйцо, творог, свёкла.');
+        showStatusMessage('Ничего не найдено. Попробуйте: яблоко, банан, клубника.');
         return;
     }
 

@@ -28,4 +28,4 @@
 
 ## Развёрнутая версия
 
-[вставить ссылку на GitHub Pages]
+[Открыть проект на GitHub Pages](https://endge-505.github.io/Recipe_Finder/)
