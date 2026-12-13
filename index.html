@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поиск рецептов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Поиск рецептов</h1>
+            <p class="subtitle">Введите продукт или блюдо на русском</p>
+        </header>
+
+        <form id="searchForm" class="search-form">
+            <input
+                type="text"
+                id="ingredientInput"
+                class="search-input"
+                placeholder="Например: яблоко, банан, клубника"
+                required
+                autocomplete="off"
+            >
+            <button type="submit" id="searchButton" class="search-button">Найти</button>
+            <button type="button" id="clearButton" class="clear-button">Очистить</button>
+        </form>
+
+        <div id="statusMessage" class="status-message"></div>
+        <div id="recipesContainer" class="recipes-grid"></div>
+    </div>
+
+    <div id="recipeModal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModalButton" class="modal-close">✕</button>
+            <div id="modalEmoji" class="modal-emoji"></div>
+            <h2 id="modalTitle" class="modal-title"></h2>
+            <div id="modalMeta" class="modal-meta"></div>
+
+            <h3 class="modal-section-title">Ингредиенты</h3>
+            <ul id="modalIngredients" class="modal-ingredients"></ul>
+
+            <h3 class="modal-section-title">Приготовление</h3>
+            <ol id="modalSteps" class="modal-steps"></ol>
+        </div>
+    </div>
+
+    <script src="recipes.js"></script>
+    <script src="modal.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
